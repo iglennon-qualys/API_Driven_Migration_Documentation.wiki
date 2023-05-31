@@ -1,5 +1,3 @@
-# Contents:
-
 * [QualysAPI module](QualysAPI)
 
     * [`QualysAPI`](QualysAPI#QualysAPI.QualysAPI)
