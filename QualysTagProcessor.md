@@ -1,118 +1,149 @@
-This library contains functions to extract, transform, manipulate and create Asset Tags
+# QualysTagProcessor module
 
-```text
-NAME
-    QualysTagProcessor
 
-FUNCTIONS
-    checkResponse(resp: xml.etree.ElementTree.Element)
-        Checks an API response for errors
+### QualysTagProcessor.checkResponse(resp: Element)
+Checks an API response for errors
 
-        Parameters:
-            resp:           A document of type xml.etree.ElementTree.Element containing a full API response
+Parameters:
 
-        Returns:
-            True           If the XML does not contain an error
-            False          If the XML contains an error
+    resp:           A document of type xml.etree.ElementTree.Element containing a full API response
 
-    createSingleTag(api: QualysAPI.QualysAPI, tag: xml.etree.ElementTree.Element)
-        Creates a single tag from tag data
+Returns:
 
-        Parameters:
-            api:        An object of class QualysAPI
-            tag:        A document of type xml.etree.Element.ElementTree containing tag data for a single tag
+    True           If the XML does not contain an error
+    False          If the XML contains an error
 
-        Returns:
-            resp:       A document of type xml.etree.Element.ElementTree containing the full API response
 
-    createTags(api: QualysAPI.QualysAPI, tags: xml.etree.ElementTree.Element)
-        Create tag hierarchies from downloaded, restructured, reparented, pruned and prepared tag data.  Makes a single API
-        call per top-level tag to include all child tags.
+### QualysTagProcessor.createSingleTag(api: [QualysAPI](QualysAPI.md#QualysAPI.QualysAPI), tag: Element)
+Creates a single tag from tag data
 
-        Parameters:
-            api:        An object of class QualysAPI
-            tags:       A document of type xml.etree.Element.ElementTree containing tag data
+Parameters:
 
-        Returns:
-            True
+    api:        An object of class QualysAPI
+    tag:        A document of type xml.etree.Element.ElementTree containing tag data for a single tag
 
-    getTagSet(api: QualysAPI.QualysAPI, sr: xml.etree.ElementTree.Element)
-        Submits an API call to obtain a TagSet
+Returns:
 
-        Parameters:
-            api:        An object of the class QualysAPI
-            sr:         A document of type xml.etree.ElementTree.Element containing a valid ServiceRequest
+    resp:       A document of type xml.etree.Element.ElementTree containing the full API response
 
-        Returns:
-            resp:       If the response does not contain an error, returns a document of type xml.etree.ElementTree.Element
-                        containing the full API response
-            None        If the response contains an error
 
-    getTags(api: QualysAPI.QualysAPI, filterlist: list = None)
-        Submits an API call to get all tags in a subscription, optionally filtered with a list of filter specifications
+### QualysTagProcessor.createTags(api: [QualysAPI](QualysAPI.md#QualysAPI.QualysAPI), tags: Element)
+Create tag hierarchies from downloaded, restructured, reparented, pruned and prepared tag data.  Makes a single API
+call per top-level tag to include all child tags.
 
-        Parameters:
-            api:            An object of the class QualysAPI
-            filterlist:     An optional parameter specifying a list of filter criteria in the format
-                            [
-                                [ "Criteria 1 Field", "Criteria 1 Operator", "Criteria 1 Value" ]
-                                [ "Criteria 2 Field", "Criteria 2 Operator", "Criteria 2 Value" ]
-                            ]
+Parameters:
 
-        Returns:
-            tags:           A XML document of type xml.etree.ElementTree.Element containing the tag data
+    api:        An object of class QualysAPI
+    tags:       A document of type xml.etree.Element.ElementTree containing tag data
 
-    handleSystemParents(target_api: QualysAPI.QualysAPI, tags: xml.etree.ElementTree.Element)
-        Reparents user-created children of system-managed tags to allow removal of system-managed tags using
-        pruneSystemTags()
+Returns:
 
-        Parameters:
-            target_api:     An object of type QualysAPI
-            tags:           A document of type xml.etree.ElementTree.Element containing tag data
+    True
 
-        Returns:
-            tags:           A document of type xml.etree.ElementTree.Element containing tag data with children of
-                            system-managed tags reparented to new tags
 
-    prepareTags(tags: xml.etree.ElementTree.Element)
-        Prepare tag data for submission in a ServiceRequest as part of an API call to create tag hierarchy from
-        downloaded, restructured, reparented and pruned tag data.  Removes id, created and modified tag fields.
+### QualysTagProcessor.getTagSet(api: [QualysAPI](QualysAPI.md#QualysAPI.QualysAPI), sr: Element)
+Submits an API call to obtain a TagSet
 
-        Parameters:
-            tags:       A document of type xml.etree.Element.ElementTree containing tag data
+Parameters:
 
-        Returns:
-            tags:       A document of type xml.etree.Element.ElementTree containing tag data with id, created and modified
-                        elements removed
+    api:        An object of the class QualysAPI
+    sr:         A document of type xml.etree.ElementTree.Element containing a valid ServiceRequest
 
-    pruneSystemTags(tags: xml.etree.ElementTree.Element)
-        Remove system-managed tags from downloaded tags list
+Returns:
 
-        Parameters:
-            tags:           A document of type xml.etree.ElementTree.Elements containing downloaded tag data
+    resp:       If the response does not contain an error, returns a document of type xml.etree.ElementTree.Element
 
-        Returns:
-            tags:           A document of type xml.etree.ElementTree.Elements containing tag data with system-managed
-                            tags removed
+        containing the full API response
 
-    reparentTag(tags: xml.etree.ElementTree.Element, parentname: str)
-        Reparents all tags in a tag set to a new parent tag
+    None        If the response contains an error
 
-        Parameters:
-            tags:       A document of type xml.etree.Element.ElementTree containing tag data
-            parentname: The name of the new parent tag
 
-        Returns:
-              newdata:  A document of type xml.etree.Element.ElementTree containing reparented tag data
+### QualysTagProcessor.getTags(api: [QualysAPI](QualysAPI.md#QualysAPI.QualysAPI), filterlist: list | None = None)
+Submits an API call to get all tags in a subscription, optionally filtered with a list of filter specifications
 
-    restructureTags(tags: xml.etree.ElementTree.Element)
-        Restructures downloaded tag data to move full tag data into parent/child tag structures.  A pre-requisite for
-        using downloaded tag data to recreate tag hierarchy and structure
+Parameters:
 
-        Parameters:
-            tags:       A document of type xml.etree.ElementTree.Element containing downloaded tag data
+    api:            An object of the class QualysAPI
+    filterlist:     An optional parameter specifying a list of filter criteria in the format
 
-        Returns:
-            tags:       A document of type xml.etree.ElementTree.Element containing restructured tag data
+    > [
 
-```
+    >     [ “Criteria 1 Field”, “Criteria 1 Operator”, “Criteria 1 Value” ]
+    >     [ “Criteria 2 Field”, “Criteria 2 Operator”, “Criteria 2 Value” ]
+
+    > ]
+
+Returns:
+
+    tags:           A XML document of type xml.etree.ElementTree.Element containing the tag data
+
+
+### QualysTagProcessor.handleSystemParents(target_api: [QualysAPI](QualysAPI.md#QualysAPI.QualysAPI), tags: Element)
+Reparents user-created children of system-managed tags to allow removal of system-managed tags using
+pruneSystemTags()
+
+Parameters:
+
+    target_api:     An object of type QualysAPI
+    tags:           A document of type xml.etree.ElementTree.Element containing tag data
+
+Returns:
+
+    tags:           A document of type xml.etree.ElementTree.Element containing tag data with children of
+
+        system-managed tags reparented to new tags
+
+
+### QualysTagProcessor.prepareTags(tags: Element)
+Prepare tag data for submission in a ServiceRequest as part of an API call to create tag hierarchy from
+downloaded, restructured, reparented and pruned tag data.  Removes id, created and modified tag fields.
+
+Parameters:
+
+    tags:       A document of type xml.etree.Element.ElementTree containing tag data
+
+Returns:
+
+    tags:       A document of type xml.etree.Element.ElementTree containing tag data with id, created and modified
+
+        elements removed
+
+
+### QualysTagProcessor.pruneSystemTags(tags: Element)
+Remove system-managed tags from downloaded tags list
+
+Parameters:
+
+    tags:           A document of type xml.etree.ElementTree.Elements containing downloaded tag data
+
+Returns:
+
+    tags:           A document of type xml.etree.ElementTree.Elements containing tag data with system-managed
+
+        tags removed
+
+
+### QualysTagProcessor.reparentTag(tags: Element, parentname: str)
+Reparents all tags in a tag set to a new parent tag
+
+Parameters:
+
+    tags:       A document of type xml.etree.Element.ElementTree containing tag data
+    parentname: The name of the new parent tag
+
+Returns:
+
+    newdata:  A document of type xml.etree.Element.ElementTree containing reparented tag data
+
+
+### QualysTagProcessor.restructureTags(tags: Element)
+Restructures downloaded tag data to move full tag data into parent/child tag structures.  A pre-requisite for
+using downloaded tag data to recreate tag hierarchy and structure
+
+Parameters:
+
+    tags:       A document of type xml.etree.ElementTree.Element containing downloaded tag data
+
+Returns:
+
+    tags:       A document of type xml.etree.ElementTree.Element containing restructured tag data

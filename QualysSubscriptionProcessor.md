@@ -1,27 +1,26 @@
-This library contains functions to export and import subscription configurations
+# QualysSubscriptionProcessor module
 
-```text
-NAME
-    QualysSubscriptionProcessor
 
-FUNCTIONS
-    exportSubscriptionConfig(api: QualysAPI.QualysAPI)
-        Export all subscription configuration settings
+### QualysSubscriptionProcessor.exportSubscriptionConfig(api: [QualysAPI](QualysAPI.md#QualysAPI.QualysAPI))
+Export all subscription configuration settings
 
-        Parameters:
-            api:            An object of the class QualysAPI
+Parameters:
 
-        Returns:
-            response:       A document of type xml.etree.ElementTree.Element containing the full XML API response
+    api:            An object of the class QualysAPI
 
-    importSubscriptionConfig(api: QualysAPI.QualysAPI, configxml: xml.etree.ElementTree.Element)
-        Import subscription configuration settings from XML obtained by exportSubscriptionConfig()
+Returns:
 
-        Parameters:
-            api:            An object of the class QualysAPI
-            configxml:      An XML document of type xml.etree.ElementTree.Element as obtained by getSubscriptionConfig()
+    response:       A document of type xml.etree.ElementTree.Element containing the full XML API response
 
-        Returns:
-            response:       A XML document of type xml.etree.ElementTree.Element containing the full API response
 
-```
+### QualysSubscriptionProcessor.importSubscriptionConfig(api: [QualysAPI](QualysAPI.md#QualysAPI.QualysAPI), configxml: Element)
+Import subscription configuration settings from XML obtained by exportSubscriptionConfig()
+
+Parameters:
+
+    api:            An object of the class QualysAPI
+    configxml:      An XML document of type xml.etree.ElementTree.Element as obtained by getSubscriptionConfig()
+
+Returns:
+
+    response:       A XML document of type xml.etree.ElementTree.Element containing the full API response

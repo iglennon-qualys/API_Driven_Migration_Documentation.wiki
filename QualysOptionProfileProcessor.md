@@ -1,28 +1,28 @@
-This library contains functions to export and import Option Profiles
+# QualysOptionProfileProcessor module
 
-```text
-NAME
-    QualysOptionProfileProcessor
 
-FUNCTIONS
-    exportOptionProfiles(source_api: QualysAPI.QualysAPI)
-        Exports all Option Profiles from a subscription
+### QualysOptionProfileProcessor.exportOptionProfiles(source_api: [QualysAPI](QualysAPI.md#QualysAPI.QualysAPI))
+Exports all Option Profiles from a subscription
 
-        Parameters:
-            source_api:         An object of the class QualysAPI
+Parameters:
 
-        Returns:
-            response:           A document of the type xml.etree.ElementTree.Element containing the full API response
+    source_api:         An object of the class QualysAPI
 
-    importOptionProfiles(target_api: QualysAPI.QualysAPI, optionprofiles: xml.etree.ElementTree.Element)
-        Imports Option Profiles to a subscription
+Returns:
 
-        Parameters:
-            target_api:         An object of the class QualysAPI
+    response:           A document of the type xml.etree.ElementTree.Element containing the full API response
 
-        Returns:
-            response:           A document of the type xml.etree.ElementTree.Element containing the full API response
 
-    responseHandler(response)
+### QualysOptionProfileProcessor.importOptionProfiles(target_api: [QualysAPI](QualysAPI.md#QualysAPI.QualysAPI), optionprofiles: Element)
+Imports Option Profiles to a subscription
 
-```
+Parameters:
+
+    target_api:         An object of the class QualysAPI
+
+Returns:
+
+    response:           A document of the type xml.etree.ElementTree.Element containing the full API response
+
+
+### QualysOptionProfileProcessor.responseHandler(response)
