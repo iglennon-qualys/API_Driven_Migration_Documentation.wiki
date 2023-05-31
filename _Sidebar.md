@@ -27,3 +27,7 @@
   * [QualysComplianceScanScheduleProcessor](QualysComplianceScanScheduleProcessor)
 <p>
 
+* [QualysCloudAgent](QualysCloudAgent.md)
+  * [QualysCloudAgentProcessor module](QualysCloudAgentProcessor.md)
+  * [CloudAgentListGenerator module](CloudAgentListGenerator.md)
+<p>
