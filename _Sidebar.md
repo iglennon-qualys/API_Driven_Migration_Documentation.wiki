@@ -21,3 +21,9 @@
   * [QualysVMScanScheduleProcessor](QualysVMScanScheduleProcessor)
 <p>
 
+* [QualysPC](QualysPC)
+  * [QualysComplianceExceptionProcessor](QualysComplianceExceptionProcessor)
+  * [QualysCompliancePolicyProcessor](QualysCompliancePolicyProcessor)
+  * [QualysComplianceScanScheduleProcessor](QualysComplianceScanScheduleProcessor)
+<p>
+
