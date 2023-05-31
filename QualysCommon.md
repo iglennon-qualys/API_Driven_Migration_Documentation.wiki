@@ -6,172 +6,172 @@ contain the root `toctree` directive. -->
 
 # Contents:
 
-* [QualysAPI module](QualysAPI.md)
+* [QualysAPI module](QualysAPI)
 
-    * [`QualysAPI`](QualysAPI.md#QualysAPI.QualysAPI)
+    * [`QualysAPI`](QualysAPI#QualysAPI.QualysAPI)
 
-        * [`QualysAPI.__init__()`](QualysAPI.md#QualysAPI.QualysAPI.__init__)
+        * [`QualysAPI.__init__()`](QualysAPI#QualysAPI.QualysAPI.__init__)
 
-        * [`QualysAPI.callCount`](QualysAPI.md#QualysAPI.QualysAPI.callCount)
+        * [`QualysAPI.callCount`](QualysAPI#QualysAPI.QualysAPI.callCount)
 
-        * [`QualysAPI.debug`](QualysAPI.md#QualysAPI.QualysAPI.debug)
+        * [`QualysAPI.debug`](QualysAPI#QualysAPI.QualysAPI.debug)
 
-        * [`QualysAPI.enableProxy`](QualysAPI.md#QualysAPI.QualysAPI.enableProxy)
+        * [`QualysAPI.enableProxy`](QualysAPI#QualysAPI.QualysAPI.enableProxy)
 
-        * [`QualysAPI.headers`](QualysAPI.md#QualysAPI.QualysAPI.headers)
+        * [`QualysAPI.headers`](QualysAPI#QualysAPI.QualysAPI.headers)
 
-        * [`QualysAPI.makeCall()`](QualysAPI.md#QualysAPI.QualysAPI.makeCall)
+        * [`QualysAPI.makeCall()`](QualysAPI#QualysAPI.QualysAPI.makeCall)
 
-        * [`QualysAPI.password`](QualysAPI.md#QualysAPI.QualysAPI.password)
+        * [`QualysAPI.password`](QualysAPI#QualysAPI.QualysAPI.password)
 
-        * [`QualysAPI.podPicker()`](QualysAPI.md#QualysAPI.QualysAPI.podPicker)
+        * [`QualysAPI.podPicker()`](QualysAPI#QualysAPI.QualysAPI.podPicker)
 
-        * [`QualysAPI.proxy`](QualysAPI.md#QualysAPI.QualysAPI.proxy)
+        * [`QualysAPI.proxy`](QualysAPI#QualysAPI.QualysAPI.proxy)
 
-        * [`QualysAPI.server`](QualysAPI.md#QualysAPI.QualysAPI.server)
+        * [`QualysAPI.server`](QualysAPI#QualysAPI.QualysAPI.server)
 
-        * [`QualysAPI.sess`](QualysAPI.md#QualysAPI.QualysAPI.sess)
+        * [`QualysAPI.sess`](QualysAPI#QualysAPI.QualysAPI.sess)
 
-        * [`QualysAPI.user`](QualysAPI.md#QualysAPI.QualysAPI.user)
+        * [`QualysAPI.user`](QualysAPI#QualysAPI.QualysAPI.user)
 
-* [QualysApplianceInput module](QualysApplianceInput.md)
+* [QualysApplianceInput module](QualysApplianceInput)
 
-    * [`generateApplianceMap()`](QualysApplianceInput.md#QualysApplianceInput.generateApplianceMap)
+    * [`generateApplianceMap()`](QualysApplianceInput#QualysApplianceInput.generateApplianceMap)
 
-    * [`readApplianceMap()`](QualysApplianceInput.md#QualysApplianceInput.readApplianceMap)
+    * [`readApplianceMap()`](QualysApplianceInput#QualysApplianceInput.readApplianceMap)
 
-* [QualysApplianceProcessor module](QualysApplianceProcessor.md)
+* [QualysApplianceProcessor module](QualysApplianceProcessor)
 
-    * [`createAppliance()`](QualysApplianceProcessor.md#QualysApplianceProcessor.createAppliance)
+    * [`createAppliance()`](QualysApplianceProcessor#QualysApplianceProcessor.createAppliance)
 
-    * [`getAppliances()`](QualysApplianceProcessor.md#QualysApplianceProcessor.getAppliances)
+    * [`getAppliances()`](QualysApplianceProcessor#QualysApplianceProcessor.getAppliances)
 
-    * [`getStaticRoutes()`](QualysApplianceProcessor.md#QualysApplianceProcessor.getStaticRoutes)
+    * [`getStaticRoutes()`](QualysApplianceProcessor#QualysApplianceProcessor.getStaticRoutes)
 
-    * [`getVLANs()`](QualysApplianceProcessor.md#QualysApplianceProcessor.getVLANs)
+    * [`getVLANs()`](QualysApplianceProcessor#QualysApplianceProcessor.getVLANs)
 
-    * [`replicateAppliance()`](QualysApplianceProcessor.md#QualysApplianceProcessor.replicateAppliance)
+    * [`replicateAppliance()`](QualysApplianceProcessor#QualysApplianceProcessor.replicateAppliance)
 
-    * [`responseHandler()`](QualysApplianceProcessor.md#QualysApplianceProcessor.responseHandler)
+    * [`responseHandler()`](QualysApplianceProcessor#QualysApplianceProcessor.responseHandler)
 
-    * [`updateAppliance()`](QualysApplianceProcessor.md#QualysApplianceProcessor.updateAppliance)
+    * [`updateAppliance()`](QualysApplianceProcessor#QualysApplianceProcessor.updateAppliance)
 
-* [QualysAssetGroupProcessor module](QualysAssetGroupProcessor.md)
+* [QualysAssetGroupProcessor module](QualysAssetGroupProcessor)
 
-    * [`buildSimpleAssetGroup()`](QualysAssetGroupProcessor.md#QualysAssetGroupProcessor.buildSimpleAssetGroup)
+    * [`buildSimpleAssetGroup()`](QualysAssetGroupProcessor#QualysAssetGroupProcessor.buildSimpleAssetGroup)
 
-    * [`build_asset_group_map()`](QualysAssetGroupProcessor.md#QualysAssetGroupProcessor.build_asset_group_map)
+    * [`build_asset_group_map()`](QualysAssetGroupProcessor#QualysAssetGroupProcessor.build_asset_group_map)
 
-    * [`convertAssetGroup()`](QualysAssetGroupProcessor.md#QualysAssetGroupProcessor.convertAssetGroup)
+    * [`convertAssetGroup()`](QualysAssetGroupProcessor#QualysAssetGroupProcessor.convertAssetGroup)
 
-    * [`createAssetGroup()`](QualysAssetGroupProcessor.md#QualysAssetGroupProcessor.createAssetGroup)
+    * [`createAssetGroup()`](QualysAssetGroupProcessor#QualysAssetGroupProcessor.createAssetGroup)
 
-    * [`getAssetGroups()`](QualysAssetGroupProcessor.md#QualysAssetGroupProcessor.getAssetGroups)
+    * [`getAssetGroups()`](QualysAssetGroupProcessor#QualysAssetGroupProcessor.getAssetGroups)
 
-    * [`responseHandler()`](QualysAssetGroupProcessor.md#QualysAssetGroupProcessor.responseHandler)
+    * [`responseHandler()`](QualysAssetGroupProcessor#QualysAssetGroupProcessor.responseHandler)
 
-* [QualysIPProcessor module](QualysIPProcessor.md)
+* [QualysIPProcessor module](QualysIPProcessor)
 
-    * [`convertDNSTrackedPCSet()`](QualysIPProcessor.md#QualysIPProcessor.convertDNSTrackedPCSet)
+    * [`convertDNSTrackedPCSet()`](QualysIPProcessor#QualysIPProcessor.convertDNSTrackedPCSet)
 
-    * [`convertDNSTrackedVMSet()`](QualysIPProcessor.md#QualysIPProcessor.convertDNSTrackedVMSet)
+    * [`convertDNSTrackedVMSet()`](QualysIPProcessor#QualysIPProcessor.convertDNSTrackedVMSet)
 
-    * [`convertIPTrackedPCSet()`](QualysIPProcessor.md#QualysIPProcessor.convertIPTrackedPCSet)
+    * [`convertIPTrackedPCSet()`](QualysIPProcessor#QualysIPProcessor.convertIPTrackedPCSet)
 
-    * [`convertIPTrackedVMSet()`](QualysIPProcessor.md#QualysIPProcessor.convertIPTrackedVMSet)
+    * [`convertIPTrackedVMSet()`](QualysIPProcessor#QualysIPProcessor.convertIPTrackedVMSet)
 
-    * [`convertNETBIOSTrackedPCSet()`](QualysIPProcessor.md#QualysIPProcessor.convertNETBIOSTrackedPCSet)
+    * [`convertNETBIOSTrackedPCSet()`](QualysIPProcessor#QualysIPProcessor.convertNETBIOSTrackedPCSet)
 
-    * [`convertNETBIOSTrackedVMSet()`](QualysIPProcessor.md#QualysIPProcessor.convertNETBIOSTrackedVMSet)
+    * [`convertNETBIOSTrackedVMSet()`](QualysIPProcessor#QualysIPProcessor.convertNETBIOSTrackedVMSet)
 
-    * [`createDNSTrackedPC()`](QualysIPProcessor.md#QualysIPProcessor.createDNSTrackedPC)
+    * [`createDNSTrackedPC()`](QualysIPProcessor#QualysIPProcessor.createDNSTrackedPC)
 
-    * [`createDNSTrackedVM()`](QualysIPProcessor.md#QualysIPProcessor.createDNSTrackedVM)
+    * [`createDNSTrackedVM()`](QualysIPProcessor#QualysIPProcessor.createDNSTrackedVM)
 
-    * [`createIPTrackedPC()`](QualysIPProcessor.md#QualysIPProcessor.createIPTrackedPC)
+    * [`createIPTrackedPC()`](QualysIPProcessor#QualysIPProcessor.createIPTrackedPC)
 
-    * [`createIPTrackedVM()`](QualysIPProcessor.md#QualysIPProcessor.createIPTrackedVM)
+    * [`createIPTrackedVM()`](QualysIPProcessor#QualysIPProcessor.createIPTrackedVM)
 
-    * [`createNETBIOSTrackedPC()`](QualysIPProcessor.md#QualysIPProcessor.createNETBIOSTrackedPC)
+    * [`createNETBIOSTrackedPC()`](QualysIPProcessor#QualysIPProcessor.createNETBIOSTrackedPC)
 
-    * [`createNETBIOSTrackedVM()`](QualysIPProcessor.md#QualysIPProcessor.createNETBIOSTrackedVM)
+    * [`createNETBIOSTrackedVM()`](QualysIPProcessor#QualysIPProcessor.createNETBIOSTrackedVM)
 
-    * [`getDNSTrackedPC()`](QualysIPProcessor.md#QualysIPProcessor.getDNSTrackedPC)
+    * [`getDNSTrackedPC()`](QualysIPProcessor#QualysIPProcessor.getDNSTrackedPC)
 
-    * [`getDNSTrackedVM()`](QualysIPProcessor.md#QualysIPProcessor.getDNSTrackedVM)
+    * [`getDNSTrackedVM()`](QualysIPProcessor#QualysIPProcessor.getDNSTrackedVM)
 
-    * [`getIPTrackedPC()`](QualysIPProcessor.md#QualysIPProcessor.getIPTrackedPC)
+    * [`getIPTrackedPC()`](QualysIPProcessor#QualysIPProcessor.getIPTrackedPC)
 
-    * [`getIPTrackedVM()`](QualysIPProcessor.md#QualysIPProcessor.getIPTrackedVM)
+    * [`getIPTrackedVM()`](QualysIPProcessor#QualysIPProcessor.getIPTrackedVM)
 
-    * [`getNETBIOSTrackedPC()`](QualysIPProcessor.md#QualysIPProcessor.getNETBIOSTrackedPC)
+    * [`getNETBIOSTrackedPC()`](QualysIPProcessor#QualysIPProcessor.getNETBIOSTrackedPC)
 
-    * [`getNETBIOSTrackedVM()`](QualysIPProcessor.md#QualysIPProcessor.getNETBIOSTrackedVM)
+    * [`getNETBIOSTrackedVM()`](QualysIPProcessor#QualysIPProcessor.getNETBIOSTrackedVM)
 
-* [QualysNetworkProcessor module](QualysNetworkProcessor.md)
+* [QualysNetworkProcessor module](QualysNetworkProcessor)
 
-    * [`createNetworks()`](QualysNetworkProcessor.md#QualysNetworkProcessor.createNetworks)
+    * [`createNetworks()`](QualysNetworkProcessor#QualysNetworkProcessor.createNetworks)
 
-    * [`generateNetworkMap()`](QualysNetworkProcessor.md#QualysNetworkProcessor.generateNetworkMap)
+    * [`generateNetworkMap()`](QualysNetworkProcessor#QualysNetworkProcessor.generateNetworkMap)
 
-    * [`getNetworks()`](QualysNetworkProcessor.md#QualysNetworkProcessor.getNetworks)
+    * [`getNetworks()`](QualysNetworkProcessor#QualysNetworkProcessor.getNetworks)
 
-    * [`responseHandler()`](QualysNetworkProcessor.md#QualysNetworkProcessor.responseHandler)
+    * [`responseHandler()`](QualysNetworkProcessor#QualysNetworkProcessor.responseHandler)
 
-* [QualysOptionProfileProcessor module](QualysOptionProfileProcessor.md)
+* [QualysOptionProfileProcessor module](QualysOptionProfileProcessor)
 
-    * [`exportOptionProfiles()`](QualysOptionProfileProcessor.md#QualysOptionProfileProcessor.exportOptionProfiles)
+    * [`exportOptionProfiles()`](QualysOptionProfileProcessor#QualysOptionProfileProcessor.exportOptionProfiles)
 
-    * [`importOptionProfiles()`](QualysOptionProfileProcessor.md#QualysOptionProfileProcessor.importOptionProfiles)
+    * [`importOptionProfiles()`](QualysOptionProfileProcessor#QualysOptionProfileProcessor.importOptionProfiles)
 
-    * [`responseHandler()`](QualysOptionProfileProcessor.md#QualysOptionProfileProcessor.responseHandler)
+    * [`responseHandler()`](QualysOptionProfileProcessor#QualysOptionProfileProcessor.responseHandler)
 
-* [QualysSubscriptionProcessor module](QualysSubscriptionProcessor.md)
+* [QualysSubscriptionProcessor module](QualysSubscriptionProcessor)
 
-    * [`exportSubscriptionConfig()`](QualysSubscriptionProcessor.md#QualysSubscriptionProcessor.exportSubscriptionConfig)
+    * [`exportSubscriptionConfig()`](QualysSubscriptionProcessor#QualysSubscriptionProcessor.exportSubscriptionConfig)
 
-    * [`importSubscriptionConfig()`](QualysSubscriptionProcessor.md#QualysSubscriptionProcessor.importSubscriptionConfig)
+    * [`importSubscriptionConfig()`](QualysSubscriptionProcessor#QualysSubscriptionProcessor.importSubscriptionConfig)
 
-* [QualysTagProcessor module](QualysTagProcessor.md)
+* [QualysTagProcessor module](QualysTagProcessor)
 
-    * [`checkResponse()`](QualysTagProcessor.md#QualysTagProcessor.checkResponse)
+    * [`checkResponse()`](QualysTagProcessor#QualysTagProcessor.checkResponse)
 
-    * [`createSingleTag()`](QualysTagProcessor.md#QualysTagProcessor.createSingleTag)
+    * [`createSingleTag()`](QualysTagProcessor#QualysTagProcessor.createSingleTag)
 
-    * [`createTags()`](QualysTagProcessor.md#QualysTagProcessor.createTags)
+    * [`createTags()`](QualysTagProcessor#QualysTagProcessor.createTags)
 
-    * [`getTagSet()`](QualysTagProcessor.md#QualysTagProcessor.getTagSet)
+    * [`getTagSet()`](QualysTagProcessor#QualysTagProcessor.getTagSet)
 
-    * [`getTags()`](QualysTagProcessor.md#QualysTagProcessor.getTags)
+    * [`getTags()`](QualysTagProcessor#QualysTagProcessor.getTags)
 
-    * [`handleSystemParents()`](QualysTagProcessor.md#QualysTagProcessor.handleSystemParents)
+    * [`handleSystemParents()`](QualysTagProcessor#QualysTagProcessor.handleSystemParents)
 
-    * [`prepareTags()`](QualysTagProcessor.md#QualysTagProcessor.prepareTags)
+    * [`prepareTags()`](QualysTagProcessor#QualysTagProcessor.prepareTags)
 
-    * [`pruneSystemTags()`](QualysTagProcessor.md#QualysTagProcessor.pruneSystemTags)
+    * [`pruneSystemTags()`](QualysTagProcessor#QualysTagProcessor.pruneSystemTags)
 
-    * [`reparentTag()`](QualysTagProcessor.md#QualysTagProcessor.reparentTag)
+    * [`reparentTag()`](QualysTagProcessor#QualysTagProcessor.reparentTag)
 
-    * [`restructureTags()`](QualysTagProcessor.md#QualysTagProcessor.restructureTags)
+    * [`restructureTags()`](QualysTagProcessor#QualysTagProcessor.restructureTags)
 
-* [QualysUserProcessor module](QualysUserProcessor.md)
+* [QualysUserProcessor module](QualysUserProcessor)
 
-    * [`convertUser()`](QualysUserProcessor.md#QualysUserProcessor.convertUser)
+    * [`convertUser()`](QualysUserProcessor#QualysUserProcessor.convertUser)
 
-    * [`createUser()`](QualysUserProcessor.md#QualysUserProcessor.createUser)
+    * [`createUser()`](QualysUserProcessor#QualysUserProcessor.createUser)
 
-    * [`createUsers()`](QualysUserProcessor.md#QualysUserProcessor.createUsers)
+    * [`createUsers()`](QualysUserProcessor#QualysUserProcessor.createUsers)
 
-    * [`generateURLs()`](QualysUserProcessor.md#QualysUserProcessor.generateURLs)
+    * [`generateURLs()`](QualysUserProcessor#QualysUserProcessor.generateURLs)
 
-    * [`getUsers()`](QualysUserProcessor.md#QualysUserProcessor.getUsers)
+    * [`getUsers()`](QualysUserProcessor#QualysUserProcessor.getUsers)
 
-    * [`responseHandler()`](QualysUserProcessor.md#QualysUserProcessor.responseHandler)
+    * [`responseHandler()`](QualysUserProcessor#QualysUserProcessor.responseHandler)
 
 # Indices and tables
 
-* [Index](genindex.md)
+* [Index](genindex)
 
-* [Module Index](py-modindex.md)
+* [Module Index](py-modindex)
 
-* [Search Page](search.md)
+* [Search Page](search)
