@@ -18,7 +18,7 @@ contain the root `toctree` directive. -->
 
     * [`outputList()`](CloudAgentListGenerator.md#CloudAgentListGenerator.outputList)
 
-* [QualysCloudAgentProcessor module](QualysCloudAgentProcessor.md)
+* [QualysCloudAgentProcessor module](QualysCloudAgentProcessor)
 
     * [`create_configuration_profile()`](QualysCloudAgentProcessor.md#QualysCloudAgentProcessor.create_configuration_profile)
 
