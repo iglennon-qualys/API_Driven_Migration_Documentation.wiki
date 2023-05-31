@@ -72,3 +72,8 @@ Bugs can be reported via the Issues section of this repository.  While the repos
 are not supported by Qualys, nor any warranty provided for their use, the author does try to keep the
 repository free from bugs wherever possible.  Not all functions contained herein have been tested, so
 your mileage may vary.
+
+## A note about the QualysWAS module
+This module has not been tested in any way.  Some functions are not implemented at all,
+others may only be partially implemented.  Use of this module is, as with other modules in
+this repository, as the user's own risk.
