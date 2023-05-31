@@ -6,25 +6,25 @@ contain the root `toctree` directive. -->
 
 # Contents:
 
-* [CloudAgentListGenerator module](CloudAgentListGenerator.md)
+* [CloudAgentListGenerator module](CloudAgentListGenerator)
 
-    * [`compareActivationKeys()`](CloudAgentListGenerator.md#CloudAgentListGenerator.compareActivationKeys)
+    * [`compareActivationKeys()`](CloudAgentListGenerator#CloudAgentListGenerator.compareActivationKeys)
 
-    * [`createActivationKey()`](CloudAgentListGenerator.md#CloudAgentListGenerator.createActivationKey)
+    * [`createActivationKey()`](CloudAgentListGenerator#CloudAgentListGenerator.createActivationKey)
 
-    * [`getActivationKeys()`](CloudAgentListGenerator.md#CloudAgentListGenerator.getActivationKeys)
+    * [`getActivationKeys()`](CloudAgentListGenerator#CloudAgentListGenerator.getActivationKeys)
 
-    * [`getAssets()`](CloudAgentListGenerator.md#CloudAgentListGenerator.getAssets)
+    * [`getAssets()`](CloudAgentListGenerator#CloudAgentListGenerator.getAssets)
 
-    * [`outputList()`](CloudAgentListGenerator.md#CloudAgentListGenerator.outputList)
+    * [`outputList()`](CloudAgentListGenerator#CloudAgentListGenerator.outputList)
 
 * [QualysCloudAgentProcessor module](QualysCloudAgentProcessor)
 
-    * [`create_configuration_profile()`](QualysCloudAgentProcessor.md#QualysCloudAgentProcessor.create_configuration_profile)
+    * [`create_configuration_profile()`](QualysCloudAgentProcessor#QualysCloudAgentProcessor.create_configuration_profile)
 
-    * [`get_configuration_profile()`](QualysCloudAgentProcessor.md#QualysCloudAgentProcessor.get_configuration_profile)
+    * [`get_configuration_profile()`](QualysCloudAgentProcessor#QualysCloudAgentProcessor.get_configuration_profile)
 
-    * [`get_configuration_profile_ids()`](QualysCloudAgentProcessor.md#QualysCloudAgentProcessor.get_configuration_profile_ids)
+    * [`get_configuration_profile_ids()`](QualysCloudAgentProcessor#QualysCloudAgentProcessor.get_configuration_profile_ids)
 
-    * [`prepare_configuration_profile()`](QualysCloudAgentProcessor.md#QualysCloudAgentProcessor.prepare_configuration_profile)
+    * [`prepare_configuration_profile()`](QualysCloudAgentProcessor#QualysCloudAgentProcessor.prepare_configuration_profile)
 
