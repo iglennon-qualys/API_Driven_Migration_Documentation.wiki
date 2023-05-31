@@ -1,9 +1,3 @@
-<!-- QualysCommon documentation master file, created by
-sphinx-quickstart on Wed May 31 16:39:51 2023.
-You can adapt this file completely to your liking, but it should at least
-contain the root `toctree` directive. -->
-# Welcome to QualysCommon’s documentation!
-
 # Contents:
 
 * [QualysAPI module](QualysAPI)
